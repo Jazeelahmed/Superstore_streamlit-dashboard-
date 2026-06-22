@@ -12,7 +12,7 @@ st.set_page_config(
 
 
 df = pd.read_csv(
-    r"C:\Users\jazee\OneDrive\Project_4.1\Data\superstore_cleaned.csv"
+    r"superstore_cleaned.csv"
 )
 
 
